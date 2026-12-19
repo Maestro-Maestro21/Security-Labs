@@ -1,0 +1,4 @@
+# Audit output can contain real account names. Never commit it.
+ADAuditReport_*/
+*.csv
+*_Summary.html
